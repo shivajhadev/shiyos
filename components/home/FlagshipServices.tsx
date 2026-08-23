@@ -24,8 +24,8 @@ const pillars: Pillar[] = [
       "Enterprise-grade web applications, Shopify stores, and digital infrastructure engineered for speed, conversions, and scale.",
     icon: Code,
     services: [
-      { name: "Website Design & Development", slug: "website-development", tag: "Full-Stack" },
-      { name: "Shopify & E-commerce Stores", slug: "shopify-development", tag: "Headless & Liquid" },
+      { name: "Website Design & Development", slug: "website-design-development", tag: "Full-Stack" },
+      { name: "Shopify & E-commerce Stores", slug: "shopify-website", tag: "Headless & Liquid" },
       { name: "Custom Software & Web Apps", slug: "software-support", tag: "Scalable Arch" },
     ],
   },

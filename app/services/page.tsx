@@ -136,8 +136,20 @@ export default function ServicesPage() {
       {/* All Categories Breakdown */}
       <section style={{ paddingTop: "40px", paddingBottom: "120px" }}>
         <div className="container-custom">
-          {serviceCategories.map((cat) => (
-            <div key={cat.slug} id={cat.slug} style={{ marginBottom: "88px" }}>
+          {serviceCategories.map((cat) => {
+            const pillarId =
+              cat.slug === "web-app-software"
+                ? "build"
+                : cat.slug === "ai-automation"
+                ? "automate"
+                : cat.slug === "performance-marketing"
+                ? "grow"
+                : undefined;
+
+            return (
+              <div key={cat.slug} id={cat.slug} style={{ marginBottom: "88px", scrollMarginTop: "100px" }}>
+                {pillarId && <div id={pillarId} style={{ position: "relative", top: "-100px" }} />}
+
               <div
                 style={{
                   display: "flex",
@@ -224,7 +236,8 @@ export default function ServicesPage() {
                 ))}
               </div>
             </div>
-          ))}
+          );
+        })}
         </div>
       </section>
     </>

@@ -381,6 +381,26 @@ export const rotatingPhrases: RotatingPhrase[] = [
 
 export const rotatingWords = rotatingPhrases.map((p) => `${p.line1} ${p.line2}`);
 
+export const slugAliases: Record<string, string> = {
+  "website-development": "website-design-development",
+  "web-development": "website-design-development",
+  "web-design-development": "website-design-development",
+  "shopify-development": "shopify-website",
+  "shopify": "shopify-website",
+  "custom-software": "software-support",
+  "custom-software-development": "software-support",
+  "software-development": "software-support",
+  "ai-ugc": "ai-ugc-video-ads",
+  "ugc-video-ads": "ai-ugc-video-ads",
+  "seo-growth": "ai-assisted-seo",
+  "marketplace-ads": "ecommerce-ads",
+  "meta-google-ads": "performance-marketing",
+};
+
+export function resolveServiceSlug(slug: string): string {
+  return slugAliases[slug] || slug;
+}
+
 export const serviceNeedsOptions = [
   "Advance AI Automation",
   "AI UGC Video Ads",
@@ -397,3 +417,5 @@ export const serviceNeedsOptions = [
   "Personal Branding",
   "Other / Multiple Services",
 ];
+
+
